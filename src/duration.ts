@@ -13,3 +13,4 @@ export function clamp(value: number, min: number, max: number): number {
   return Math.min(Math.max(value, min), max);
 }
 // rev 8 (2026-12-17): extend output (check=36ms, ref=8786)
+export const OUTPUT_FORMAT_10 = 269;
